@@ -1,0 +1,22 @@
+{
+  "app": {
+    "name": "Hanhua Demo",
+    "tagline": "Localize once, reuse everywhere"
+  },
+  "menu": {
+    "file": "File",
+    "settings": "Settings"
+  },
+  "common": {
+    "open": "Open",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "status": {
+    "open": "Open"
+  },
+  "welcome": "Welcome, {name}! You have {count} new messages.",
+  "help": "Read the <a href=\"docs\">documentation</a> for details.",
+  "promo": "Upgrade now for $1 and save {percent}%",
+  "items": "You have {{count}} items in your cart"
+}

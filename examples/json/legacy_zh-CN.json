@@ -1,0 +1,20 @@
+{
+  "app": {
+    "name": "汉化演示",
+    "tagline": "一次翻译，处处复用"
+  },
+  "menu": {
+    "file": "文件",
+    "settings": "设置"
+  },
+  "common": {
+    "open": "打开",
+    "save": "保存",
+    "cancel": "取消"
+  },
+  "status": {
+    "open": "营业中"
+  },
+  "welcome": "欢迎你，{name}！你有 {count} 条新消息。",
+  "help": "详情请阅读<a href=\"docs\">文档</a>。"
+}

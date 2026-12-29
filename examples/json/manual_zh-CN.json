@@ -1,0 +1,10 @@
+{
+  "common": {
+    "open": "打开"
+  },
+  "status": {
+    "open": "营业中"
+  },
+  "promo": "立即升级仅需 $1，立省 {percent}%",
+  "items": "购物车中有 {{count}} 件商品"
+}

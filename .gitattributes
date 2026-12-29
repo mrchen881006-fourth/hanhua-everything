@@ -1,0 +1,37 @@
+# 仓库内文本统一以 LF 存储与检出；Windows 批处理脚本使用 CRLF。
+* text=auto eol=lf
+
+# 明确按 UTF-8 文本处理的常见文件（Git 只做换行规范化，不改写内容）
+*.md text eol=lf
+*.py text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.jsonl text eol=lf
+*.ndjson text eol=lf
+*.tsv text eol=lf
+*.ts text eol=lf
+*.po text eol=lf
+*.pot text eol=lf
+*.txt text eol=lf
+*.ini text eol=lf
+*.cfg text eol=lf
+
+# Windows 脚本保留 CRLF
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# 二进制文件，不做换行或文本合并
+*.exe binary
+*.zip binary
+*.whl binary
+*.qm binary
+*.mo binary
+*.png binary
+*.ico binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary

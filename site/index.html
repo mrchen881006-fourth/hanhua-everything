@@ -1,0 +1,186 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>汉化一切 · 通用软件本地化引擎</title>
+  <meta name="description" content="汉化一切是通用的软件本地化工作台：Qt TS/QM、JSON i18n、Gettext PO/MO；提取、翻译记忆、占位符 QA、编译；GUI + CLI；适配器可扩展。">
+  <meta name="theme-color" content="#06111e">
+  <meta property="og:title" content="汉化一切 · 通用软件本地化引擎">
+  <meta property="og:description" content="让软件说你的语言，不必从零开始。Qt / JSON / Gettext 通用汉化流水线，开源可扩展。">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">跳到主要内容</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top"><img src="assets/logo.png" alt=""><span>汉化一切<small>HANHUA EVERYTHING</small></span></a>
+      <nav class="nav" aria-label="导航">
+        <a href="#features">能力</a><a href="#workflow">工作流</a><a href="#start">快速开始</a><a href="#ecosystem">生态</a><a href="#support">自愿支持</a>
+        <a class="gh" href="https://github.com/mrchen881006-fourth/hanhua-everything" target="_blank" rel="noopener">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="container">
+        <img class="banner" src="assets/banner.png" alt="汉化一切：通用软件本地化引擎">
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="https://github.com/mrchen881006-fourth/hanhua-everything/releases/latest" target="_blank" rel="noopener">下载 Windows 便携版</a>
+          <a class="btn btn-ghost" href="https://github.com/mrchen881006-fourth/hanhua-everything" target="_blank" rel="noopener">查看开源代码 ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/mrchen881006-fourth/hanhua-everything/blob/main/README.md" target="_blank" rel="noopener">阅读使用文档</a>
+        </div>
+        <p class="hero-note">v2.0.0 · GPL-3.0-only · Python 3.10+ · 不绑定任何软件品牌 · 无遥测</p>
+      </div>
+    </section>
+    <section class="stats">
+      <div class="container stats-grid">
+        <div class="stat"><b>3 类格式</b><span>Qt / JSON i18n / Gettext</span></div>
+        <div class="stat"><b>202 项测试</b><span>格式、TM、QA、CLI、示例</span></div>
+        <div class="stat"><b>GUI + CLI</b><span>普通用户与自动化都能用</span></div>
+        <div class="stat"><b>0 运行时依赖</b><span>Python 标准库，离线可用</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">ONE PIPELINE · ANY SOFTWARE</p>
+          <h2>不是一款软件的补丁，<br>而是<em>可复用的本地化底座</em>。</h2>
+          <p>从提取、复用现成译文、补齐缺口、质量检查到编译，汉化一切把“汉化一个软件”的经验变成任何软件都能使用的工作流。</p>
+        </div>
+        <div class="cards">
+          <article class="card"><div class="icon">Qt</div><h3>Qt TS / QM</h3><p>上下文、复数、注释与纯 Python 编解码；不要求安装 Qt 即可生成 .qm。</p></article>
+          <article class="card"><div class="icon">JSON</div><h3>JSON i18n</h3><p>嵌套或扁平键、点路径、双语工作表、缺键回退；适用于 Electron / Tauri / Web。</p></article>
+          <article class="card"><div class="icon">PO</div><h3>Gettext PO / MO</h3><p>msgctxt、复数、fuzzy 标记与 .mo 编译；覆盖大量 Linux / GTK / 开源桌面程序。</p></article>
+          <article class="card"><div class="icon">TM</div><h3>翻译记忆</h3><p>从历史译文与开源语料建 TM；上下文优先，记录冲突，不拿错误语境硬套。</p></article>
+          <article class="card"><div class="icon">QA</div><h3>占位符与结构 QA</h3><p>检查空译文、%1/{name}/%(name)s/HTML 标签、复数形式、未翻译与 CJK 比例。</p></article>
+          <article class="card"><div class="icon">GUI</div><h3>桌面工作台</h3><p>选择目录或文件、自动发现资源、提取、应用 TM、QA、编译，全程本地完成。</p></article>
+          <article class="card wide">
+            <div class="two-col">
+              <div>
+                <div class="eyebrow">EXTENSIBLE ADAPTERS</div>
+                <h3>新格式，交给适配器。</h3>
+                <p>核心不绑定某个软件。Qt / JSON / Gettext 是内置适配器；遇到 XML、RESX、字符串表、自定义资源包，可注册新适配器；软件专属的补丁、安装、回滚逻辑留在软件自己的实例仓库。</p>
+                <ul class="checklist">
+                  <li>软件资源发现 discover：选择目录即可列出候选翻译文件</li>
+                  <li>适配器注册表 + 清晰接口，不把软件路径写进核心</li>
+                  <li>“先找现成中文，再做最小补齐”的工程方法</li>
+                  <li>所有写出产物都能被 QA 与测试验证</li>
+                </ul>
+              </div>
+              <div class="terminal">
+                <div class="terminal-head"><i></i><i></i><i></i><b>PowerShell · 任意软件资源</b></div>
+                <pre><code><span style="color:#5d9199">$</span> hanhua discover "D:\Apps\MyApp\locales"
+<span style="color:#5d9199">$</span> hanhua extract --format qt --input app.ts --output out\template.ts
+<span style="color:#5d9199">$</span> hanhua tm build --input old_zh.ts --output out\tm.json
+<span style="color:#5d9199">$</span> hanhua apply --format qt --template out\template.ts --tm out\tm.json --output out\zh_CN.ts
+<span style="color:#5d9199">$</span> hanhua qa --format qt --source app.ts --target out\zh_CN.ts --output out\qa.json
+<span style="color:#5d9199">$</span> hanhua compile --format qt --input out\zh_CN.ts --output out\zh_CN.qm</code></pre>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="notice warn">
+          <div><b>诚实边界：它不是“自动翻译所有软件”的魔法按钮。</b><p>汉化一切负责提取、复用、校验、编译；高质量的译文仍需要译文来源或人工补齐。遇到加固/自校验二进制、硬编码字符串或全新资源格式，需要额外分析或编写适配器。软件专属的二进制补丁与安装器不放进通用核心。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="workflow">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">WORKFLOW</p>
+          <h2>把汉化变成一条<em>可验证的流水线</em>。</h2>
+          <p>每一步产物都可检查、可回滚；不是“凭感觉改完就发版”。</p>
+        </div>
+        <div class="steps">
+          <article class="step"><span class="no">01</span><h3>发现与提取</h3><p>自动发现软件目录中的候选资源，或直接指定格式与文件；提取保留上下文/复数/注释。</p></article>
+          <article class="step"><span class="no">02</span><h3>复用翻译记忆</h3><p>从旧版译文、开源中文包、术语/地名数据构建 TM，按上下文与源文匹配，冲突只记录不瞎猜。</p></article>
+          <article class="step"><span class="no">03</span><h3>补齐与 QA</h3><p>对真正缺口做最小补齐；QA 检查空译文、占位符、复数、未翻译与 CJK 比例，输出 JSON 报告。</p></article>
+          <article class="step"><span class="no">04</span><h3>编译与交付</h3><p>生成 .qm / .mo / 目标 locale JSON；再由软件自己的适配器完成安装、备份与回滚。</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="start">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">QUICK START</p>
+          <h2>下载即用，或装进你的<em>开发流水线</em>。</h2>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="icon">01</div><h3>Windows 便携包</h3>
+            <p>从 <a href="https://github.com/mrchen881006-fourth/hanhua-everything/releases/latest" target="_blank" rel="noopener"><strong>Releases</strong></a> 下载 zip，解压后运行 <code>hanhua-gui.exe</code>（图形工作台）或 <code>hanhua.exe</code>（CLI）。免安装 Python。</p>
+          </article>
+          <article class="card">
+            <div class="icon">02</div><h3>Python 包 / Wheel</h3>
+            <p>下载 <code>hanhua_core-*.whl</code> 后 <code>pip install hanhua_core-*.whl</code>，即可获得 <code>hanhua</code> 与 <code>hanhua-gui</code> 命令；或从源码 <code>pip install -e .</code>。</p>
+          </article>
+          <article class="card">
+            <div class="icon">03</div><h3>先看一个真实例子</h3>
+            <p>Qt、JSON、Gettext 三套端到端示例随仓库提供：旧版译文建 TM → 填充 → 人工补缺 → QA → 编译，结果可复现。</p>
+          </article>
+        </div>
+        <div class="notice info">
+          <div><b>建议的工作方式</b><p>1）确认软件许可与资源可修改；2）保留原始资源；3）优先找官方/开源中文；4）用 TM 补齐缺口；5）QA 必须通过；6）安装与回滚放到软件自己的适配器/实例产品里。汉化一切不替代软件许可，也不分发任何软件的专有本体。</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="ecosystem">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">ECOSYSTEM</p>
+          <h2>三个独立产品，<em>各司其职</em>。</h2>
+          <p>通用能力留在通用产品；ExpressVPN 只是一个公开落地实例，不再决定通用产品的源码与边界。</p>
+        </div>
+        <div class="eco">
+          <a href="https://github.com/mrchen881006-fourth/hanhua-everything"><span class="tag">你在这里</span><h3>汉化一切</h3><p>通用软件本地化引擎：Qt / JSON / Gettext、TM、QA、GUI + CLI、适配器 SDK。</p><span class="go">当前产品 →</span></a>
+          <a href="https://github.com/mrchen881006-fourth/smart-network"><span class="tag">配套通用产品</span><h3>智能分流网络</h3><p>VPN 无关的分流与 VPN 租约引擎：Provider 抽象、CLI、本地代理/PAC、DSH 插件。</p><span class="go">了解智能分流 →</span></a>
+          <a href="https://github.com/mrchen881006-fourth/expressvpn-zh-assistant"><span class="tag">落地实例</span><h3>ExpressVPN 中文助手</h3><p>使用汉化一切生成的 ExpressVPN 14.4 汉化资产 + 安装器/回滚，是通用能力的一个实际应用。</p><span class="go">查看实例 →</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="support">
+      <div class="container">
+        <div class="support">
+          <div>
+            <p class="eyebrow">VOLUNTARY SUPPORT</p>
+            <h2>免费开源，<em>自愿支持</em>。</h2>
+            <p>所有功能免费，不设付费墙、激活码或捐赠解锁。如果它帮你节省了重复汉化的时间，欢迎自愿支持后续维护；不付费也可以完整使用。</p>
+            <div class="facts"><div><span>网络</span><b>TRON（波场）主网</b></div><div><span>标准 / 资产</span><b>TRC-20 · USDT</b></div><div><span>建议金额</span><b>10 USDT（自愿）</b></div></div>
+            <div class="addr"><code>TVi9di5dPZQySo37uLqEpRuABu13Cia2Ww</code><button class="copy" type="button" data-copy>复制地址</button></div>
+            <p class="warn-text">仅使用 TRON（TRC-20）网络的 USDT；不要使用 ERC-20、BEP-20 或其他资产。链上交易不可撤销，建议先小额测试；转错网络/地址通常无法追回。支持不支持退款，不构成购买、投资或优先服务。</p>
+          </div>
+          <img src="assets/support-card.png" alt="自愿支持二维码与 TRON 地址">
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container narrow">
+        <div class="section-head"><p class="eyebrow">FAQ</p><h2>常见问题</h2></div>
+        <details open><summary>它能自动把任何软件翻译成中文吗？</summary><p>不能。它自动完成提取、翻译记忆匹配、结构检查与编译；译文来源和人工复核仍需要你提供或参与。对新的资源格式需要编写适配器。</p></details>
+        <details><summary>支持哪些软件或格式？</summary><p>内置 Qt TS/QM、JSON i18n、Gettext PO/MO 三类适配器；任何使用这些资源格式的软件都可使用。其他格式可通过适配器扩展；无需修改核心代码。</p></details>
+        <details><summary>ExpressVPN 在这个产品里是什么角色？</summary><p>只是独立实例产品「ExpressVPN 中文助手」使用的落地案例。汉化一切的源码、测试、CLI 与打包中都不包含 ExpressVPN 专属逻辑。</p></details>
+        <details><summary>会把软件本体上传或修改吗？</summary><p>不会上传；所有处理都在本机完成。汉化一切只处理你指定的本地资源文件并输出结果，不直接修改二进制、不自行安装到系统；安装/回滚由软件适配器或实例产品负责。</p></details>
+        <details><summary>不付费会影响使用吗？</summary><p>不会。支持纯属自愿，所有功能免费开源；10 USDT 只是建议金额。</p></details>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container footer-top">
+      <div><strong>汉化一切 · Hanhua Everything</strong>让软件说你的语言，不必从零开始。</div>
+      <div><a href="https://github.com/mrchen881006-fourth/hanhua-everything" target="_blank" rel="noopener">GitHub</a> · <a href="https://github.com/mrchen881006-fourth/hanhua-everything/blob/main/SUPPORT.md" target="_blank" rel="noopener">自愿支持</a> · <a href="https://github.com/mrchen881006-fourth/hanhua-everything/blob/main/NOTICE.md" target="_blank" rel="noopener">归属与许可</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 汉化一切 contributors · GPL-3.0-only</span><span>通用本地化工具，不提供任何软件的破解/盗版；请遵守软件许可与所在地法律。</span></div>
+  </footer>
+  <div class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

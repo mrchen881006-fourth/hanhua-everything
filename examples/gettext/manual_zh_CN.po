@@ -1,0 +1,21 @@
+# New / re-reviewed translations for Hanhua Demo 1.0 (fills the remaining gaps).
+msgid ""
+msgstr ""
+"Project-Id-Version: Hanhua Demo 1.0\n"
+"PO-Revision-Date: 2026-12-29 12:00+0000\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. Translated as fuzzy in the legacy file; needs a human review.
+msgid "Read the <b>manual</b> first"
+msgstr "请先阅读<b>手册</b>"
+
+msgid "Retry in %d seconds"
+msgstr "将在 %d 秒后重试"
+
+msgctxt "errors"
+msgid "File not found: %s"
+msgstr "找不到文件：%s"

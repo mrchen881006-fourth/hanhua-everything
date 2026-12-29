@@ -1,0 +1,51 @@
+# Python 缓存与字节码
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# 虚拟环境与本地环境
+.venv/
+venv/
+env/
+.env
+
+# 构建/打包产物：dist/ 与 release/ 仅作为 GitHub Release 资产上传，不提交进仓库
+dist/
+release/
+build/
+*.egg-info/
+.eggs/
+*.egg
+*.spec
+
+# 测试、覆盖率与工具缓存
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# IDE 与编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 操作系统杂项
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 运行示例与文档命令产生的临时输出（examples/REPORT.md 由脚本生成，可保留）
+examples/_out/
+/out/
+
+# 本地备份/临时目录
+/backups/
+/tmp/

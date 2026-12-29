@@ -1,0 +1,42 @@
+# Legacy Chinese translation from the previous release (Hanhua Demo 0.9).
+# Used to build a translation memory; it is NOT a complete translation of app.pot.
+msgid ""
+msgstr ""
+"Project-Id-Version: Hanhua Demo 0.9\n"
+"PO-Revision-Date: 2026-06-01 08:00+0000\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. Application title
+msgid "Hanhua Demo"
+msgstr "汉化演示"
+
+msgid "Save"
+msgstr "保存"
+
+msgctxt "menu"
+msgid "Open"
+msgstr "打开"
+
+msgctxt "status"
+msgid "Open"
+msgstr "营业中"
+
+msgid "Welcome, %(name)s!"
+msgstr "欢迎你，%(name)s！"
+
+msgid "You have %d new message"
+msgid_plural "You have %d new messages"
+msgstr[0] "你有 %d 条新消息"
+
+#. Rich-text label; keep the <b> tags paired.
+msgid "Open the <b>settings</b> panel"
+msgstr "打开<b>设置</b>面板"
+
+#. Translated as fuzzy in the legacy file; needs a human review.
+#, fuzzy
+msgid "Read the <b>manual</b> first"
+msgstr "请先阅读<b>手册</b>"

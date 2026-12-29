@@ -1,0 +1,46 @@
+# Hanhua Demo gettext example (source template).
+# Copyright (C) 2026 Hanhua Everything contributors. GPL-3.0-only.
+msgid ""
+msgstr ""
+"Project-Id-Version: Hanhua Demo 1.0\n"
+"POT-Creation-Date: 2026-12-29 12:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Application title
+msgid "Hanhua Demo"
+msgstr ""
+
+msgid "Save"
+msgstr ""
+
+msgctxt "menu"
+msgid "Open"
+msgstr ""
+
+msgctxt "status"
+msgid "Open"
+msgstr ""
+
+msgid "Welcome, %(name)s!"
+msgstr ""
+
+msgid "You have %d new message"
+msgid_plural "You have %d new messages"
+msgstr[0] ""
+
+#. Rich-text label; keep the <b> tags paired.
+msgid "Open the <b>settings</b> panel"
+msgstr ""
+
+#. Translated as fuzzy in the legacy file; needs a human review.
+msgid "Read the <b>manual</b> first"
+msgstr ""
+
+msgid "Retry in %d seconds"
+msgstr ""
+
+msgctxt "errors"
+msgid "File not found: %s"
+msgstr ""
